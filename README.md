@@ -1,19 +1,34 @@
-# myapp
+REQUISITOS TÉCNICOS:
 
-A new Flutter project.
+Estructura de Datos: Crea una lista de 14 objetos (Map) que representen productos reales de BK (Whopper, Stacker, Nuggets, etc.). Cada objeto debe tener: titulo, subtitulo, rating (int 1-5) e img (URL de GitHub).
 
-## Getting Started
+Layout Principal: Usa un GridView.builder dentro de un Scaffold.
 
-This project is a starting point for a Flutter application.
+Configura crossAxisCount: 2 (2 columnas).
 
-A few resources to get you started if this is your first Flutter project:
+Establece un childAspectRatio: 0.68 para permitir que las tarjetas sean altas y quepan 7 filas sin que el texto se amontone.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Diseño de la Tarjeta (Card):
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Debe tener un fondo blanco, bordes redondeados (15.0) y sombra suave.
+
+Imagen: Debe ocupar la mitad superior de la tarjeta con BoxFit.cover. Incluye un errorBuilder que muestre Icons.fastfood si la URL falla.
+
+Texto (3 Filas Inferiores):
+
+Fila 1: Nombre del producto en negrita (Color Café #502915).
+
+Fila 2: Descripción corta en gris.
+
+Fila 3: Una fila de 5 iconos de estrellas (Icons.star) de color naranja BK (#F5A623).
+
+Identidad Visual:
+
+AppBar: Color Rojo BK (#D62300) con el título 'BK GRID MENU' centrado.
+
+BackgroundColor: Color Crema BK (#F5EBD7).
+
+Restricción: No utilices librerías externas de Firebase ni Google Fonts para evitar errores de compilación, usa solo widgets nativos de Material."
 
 
 <img width="1227" height="741" alt="image" src="https://github.com/user-attachments/assets/ba27c7d5-7b85-429e-b900-84beec084a7d" />
